@@ -1,0 +1,1 @@
+* [How to Give a Great Research Talk](https://www.youtube.com/watch?v=sT_-owjKIbA) by Simon Peyton Jones.
