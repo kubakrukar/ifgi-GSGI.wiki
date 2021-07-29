@@ -1,3 +1,3 @@
 * Take smart (interconnected) notes aka create a "personal wikipedia" with [Roam Research](https://roamresearch.com/) (paid and takes your data) or [Athens](https://github.com/athensresearch/athens) (open source and local storage).
 
-  * There is [a book](https://takesmartnotes.com/) explaining the concept behind the approach.
+  * There is [a book](https://takesmartnotes.com/) explaining the concept behind the approach and the first chapter alone gives a good overview - it is [available online](file:///Users/kubakrukar/Downloads/sample-english-1.pdf).
