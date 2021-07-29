@@ -2,6 +2,8 @@
 
 * [[Presentation tips]]
 
+* [[Writing tips]]
+
 * [[Managing your personal brand]]
 
 * [[Find a summer school]]
