@@ -9,3 +9,5 @@ Topics covered during the meetings:
 * [[Productivity techniques]]
 
 * [[Getting feedback]]
+
+* [[Taking notes]]
