@@ -7,4 +7,4 @@
 
 * [Books of Cal Newport](https://www.amazon.de/-/en/Cal-Newport/e/B001IGNR0U?ref=sr_ntt_srch_lnk_1&qid=1627548863&sr=8-1) recommended by >1 GSGI members :-)
 
-* How to apply AGILE methods to Academia: minutes from our past meeting contain a link to few articles and their summary, [here](https://github.com/kubakrukar/ifgi-GSGI/blob/main/GSGI_meeting_minutes_12_05_21.pdf).
+* [How to apply AGILE methods to Academia](https://github.com/kubakrukar/ifgi-GSGI/blob/main/GSGI_meeting_minutes_12_05_21.pdf): minutes from our past meeting contain a link to few articles and their summary.
