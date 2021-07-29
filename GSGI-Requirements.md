@@ -1,1 +1,31 @@
-TODO
+# Orga: Required Courses
+The course structure for the GSGI can be found from p. 7 on the following [Link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
+
+## Orientation camp 
+When you start graduate school, we usually have an event in which there is a presentation about the graduate school and newcomers give their presentations to join the graduate school. 
+
+## Forschungskolloquium 
+This is the GI Forum
+
+## Virtual research seminar
+Your monthly GSGI meetings count as virtual seminars.
+
+## Inter disciplinary courses and advanced GI topics
+All courses that you either take or give in our master's degree (or computer science degree) count in this module.
+
+## General studies
+These can be language courses, writing courses, a course on ethics, courses from the Graduate Center.
+
+## Summer School
+You can participate in a summer school or anything like that you are interested in. Due to corona, this is probably not possible or not feasible, because the digital offers are not attractive. If you don’t find any attractive offers, we will discuss a workaround.
+
+## Workshop/Symposium
+You should organize a workshop, symposium, your own summer school, or something alike. This can also be a virtual workshop. Ideally, this is in your area of expertise and happens towards the end of your Ph.D. It should not be useless extra work, but help you to improve your visibility in your research community.
+
+## Career Development
+Courses by the [Graduate Center](https://www.uni-muenster.de/GraduateCentre/en/events/Events.html)
+
+## Aditional remarks
+Sometimes the courses are in LSF, but they don’t need to be there. It is enough if you list that you took the class when you took it and which module it should go to. In the end, we sign the list and hand it over to the examination office.
+
+If you find any other (online) course offered by somebody else which you would like, suggest to your supervisor to use this as a course in some module. The course program is intended as an incentive to take an interesting course, not as an additional burden!
