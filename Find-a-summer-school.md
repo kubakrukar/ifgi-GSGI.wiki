@@ -1,5 +1,7 @@
 ## Search engines for summer schools:
 
+Has anyone tried any of them and can recommend the content?
+
 * https://www.summerschoolsineurope.eu/
 
 * https://www.resurchify.com/
