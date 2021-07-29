@@ -3,6 +3,9 @@ The course structure for the GSGI can be found from p. 7 on the following [link]
 ### Orientation camp 
 When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. 
 
+### First-year Proposal Presentation
+At the end of the first year, you are asked to do a presentation about your Research Proposal. The presentation is around 15 minutes + 10 min discussion and a further committee meeting. Your proposal should be 2-5 pages + 1-page time schedule and should be sent 5 days before presentation to all professors. Preferably also shared with the GSGI group. **Proposal Content: Intro, Related Work, Research Questions and Objectives, Methods + Workpackages, Expected Results / Evaluation**
+
 ### Forschungskolloquium 
 This is the [GI-Forum](https://www.uni-muenster.de/Geoinformatics/en/GI-Forum/index.php)
 
