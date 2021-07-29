@@ -4,3 +4,5 @@
 
 * A nice [newsletter](https://www.oliverburkeman.com/so/14NZw7Z67?languageTag=en&cid=85e79baf-c0fc-4866-b3ab-8399eb988adb#/main) about productivity:
 > The real lesson – or one of them – is that it pays to use whatever freedom you do have over your schedule not to "maximise your time" or "optimise your day", in some vague way, but specifically to ringfence three or four hours of undisturbed focus (ideally when your energy levels are highest). Stop assuming that the way to make progress on your most important projects is to work for longer.
+
+* [Books of Cal Newport](https://www.amazon.de/-/en/Cal-Newport/e/B001IGNR0U?ref=sr_ntt_srch_lnk_1&qid=1627548863&sr=8-1) recommended by >1 GSGI members :-)
