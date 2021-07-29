@@ -1,4 +1,4 @@
-Topics covered during the meetings:
+## Topics covered during the meetings:
 
 * [[Presentation tips]]
 
@@ -11,3 +11,10 @@ Topics covered during the meetings:
 * [[Getting feedback]]
 
 * [[Taking notes]]
+
+
+## How to contribute to this page
+
+Please only add resources and tips that **you personally tried and recommend**. Do not add things that you haven't read or used.
+
+In order to edit the 
