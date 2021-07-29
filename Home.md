@@ -1,5 +1,5 @@
 Topics covered during the meetings:
 
-* [[Presentations tips]]
+* [[Presentation tips]]
 * [[Managing your personal brand]]
 * [[Find a summer school]]
