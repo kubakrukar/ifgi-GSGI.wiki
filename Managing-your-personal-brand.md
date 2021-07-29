@@ -4,4 +4,4 @@
 
 # Take control of your personal brand
 
-* [Slides by Violeta](files/brand-Violeta.pdf)
+* [Slides by Violeta](Brand-Violeta.pdf)
