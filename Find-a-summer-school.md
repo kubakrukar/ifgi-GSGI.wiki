@@ -2,7 +2,7 @@
 
 Has anyone tried any of them and can recommend the content?
 
-* https://www.summerschoolsineurope.eu/
+* https://www.summerschoolsineurope.eu/ - This website is useful when you're interested in more general topics like for example languages, coding skills etc.
 
 * https://www.resurchify.com/
 
