@@ -10,13 +10,13 @@
 
    * ...and [conference proceedings with reproducible-paper badges](https://agile-giss.copernicus.org/articles/)
 
-* Slides from Jakub's block course will appear here
+
 
 # Reproducibility checklists
 
 
 
-# Reproducible research GSGI block course in 2021 (moderated by Jakub)
+# Reproducible research GSGI block course in 2021 
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
 
@@ -25,3 +25,5 @@
 * [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u)
 
 * [Slides from reproducing the AGILE papers](http://go.wwu.de/xhtf9)
+
+* Slides from Jakub's block course will appear here
