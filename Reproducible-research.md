@@ -1,6 +1,6 @@
 # Useful overview material
 
-* [Reproducibility knowledge base at WWU](https://confluence.uni-muenster.de/display/r2s2/Reproducible+research%3A+general+material) has tones of resources.
+* [Reproducibility knowledge base at WWU](https://confluence.uni-muenster.de/display/r2s2/Reproducible+research%3A+general+material) has tones of **curated** resources.
 
 * [RIOT youtube channel](https://www.youtube.com/c/RIOTScienceClub/videos)
 
