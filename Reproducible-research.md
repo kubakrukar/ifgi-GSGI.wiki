@@ -31,4 +31,4 @@
 
 # Too much information?
 
-Just adopt [this workflow](https://doi.org/10.5964/qcmb.3763) or use [this R package](https://doi.org/10.3233/ds-210031) or use [MyBinder](https://mybinder.org/).
+Just adopt [this workflow](https://doi.org/10.5964/qcmb.3763) or use [this R package](https://doi.org/10.3233/ds-210031) or put your code on github and paste it to [MyBinder](https://mybinder.org/).
