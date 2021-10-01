@@ -21,7 +21,7 @@
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
 
-    * ...and [jointly created notes from that talk](http://go.wwu.de/nh5zv)
+    * ...and [collaborative notes from that talk](http://go.wwu.de/nh5zv)
 
 * [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u)
 
