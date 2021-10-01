@@ -1,0 +1,27 @@
+# Useful overview material
+
+* [Reproducibility knowledge base at WWU](https://confluence.uni-muenster.de/display/r2s2/Reproducible+research%3A+general+material) has tones of resources.
+
+* [RIOT youtube channel](https://www.youtube.com/c/RIOTScienceClub/videos)
+
+* [The Turing Way ebook](https://the-turing-way.netlify.app/welcome.html)
+
+* [Reproducibility policy at the AGILE conference](https://reproducible-agile.github.io/2021/)
+
+   * ...and [conference proceedings with reproducible-paper badges](https://agile-giss.copernicus.org/articles/)
+
+* Slides from Jakub's block course will appear here
+
+# Reproducibility checklists
+
+
+
+# Reproducible research GSGI block course in 2021 (moderated by Jakub)
+
+* [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
+
+    * ...and [jointly created notes from that talk](http://go.wwu.de/nh5zv)
+
+* [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u)
+
+* [Slides from reproducing the AGILE papers](http://go.wwu.de/xhtf9)
