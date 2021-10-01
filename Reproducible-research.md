@@ -16,6 +16,7 @@
 
 
 
+
 # Reproducible research GSGI block course in 2021 
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
@@ -27,3 +28,7 @@
 * [Slides from reproducing the AGILE papers](http://go.wwu.de/xhtf9)
 
 * Slides from Jakub's block course will appear here
+
+# Too much information?
+
+Just adopt [this workflow](https://doi.org/10.5964/qcmb.3763) or use [this R package](https://doi.org/10.3233/ds-210031).
