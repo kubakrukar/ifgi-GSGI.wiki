@@ -14,6 +14,8 @@
 
 * [[Taking notes]]
 
+* [[Reproducible research]]
+
 
 ## How to contribute to this page
 
