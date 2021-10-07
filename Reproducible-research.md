@@ -34,7 +34,7 @@
 
     * there seems to be a bug in MyBinder and `install.R` is not always called automatically. Call `install.R` at the beginning of your script.
 
-* Feedback session: [spreadsheet with links to each other's reproducible OSF/GitHub projects](go.wwu.de/lp4jt)
+* Feedback session: [spreadsheet with links to each other's reproducible OSF/GitHub projects](http://go.wwu.de/lp4jt)
 
 * [Jakub's slides](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/Reproducible_research_course/2021.10.0607_Jakubs_slides.pdf)
 
