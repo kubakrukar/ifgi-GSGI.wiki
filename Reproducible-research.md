@@ -30,9 +30,13 @@
 
     * in order to open the RStudio window in Binder automatically, add this at the end of the binder link: `?urlpath=rstudio`
 
+    * if you're uploading .Rmd files to GitHub you can use `output: github_document` in order to knit into .md files that are rendered by GithHub in the browser (i.e., the reader can see the output without downloading/cloning the repo)
+
+    * there seems to be a bug in MyBinder and `install.R` is not always called automatically. Call it at the beginning of your script.
+
 * Feedback session: [spreadsheet with links to each other's projects](go.wwu.de/lp4jt)
 
-* Slides from Jakub's block course will appear here
+* [Jakub's slides]
 
 # Too much information?
 
