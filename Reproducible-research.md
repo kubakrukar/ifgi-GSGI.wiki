@@ -10,7 +10,7 @@
 
    * ...and [conference proceedings with reproducible-paper badges](https://agile-giss.copernicus.org/articles/)
 
-   * ...and [reproducibility guidelines with useful phrases and minimal-vs-recommended practices](https://osf.io/numa5/)
+   * ...and [reproducibility guidelines with useful phrases for your DASA section](https://osf.io/numa5/)
 
 
 
