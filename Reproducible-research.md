@@ -12,20 +12,25 @@
 
 
 
-# Reproducibility checklists
-
-
-
-
 # Reproducible research GSGI block course in 2021 
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
 
-    * ...and [collaborative notes from that talk](http://go.wwu.de/nh5zv)
+    * ...and [collaborative notes from that talk](http://go.wwu.de/nh5zv) [pdf]
 
-* [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u)
+* [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u) [png]
 
 * [Slides from reproducing the AGILE papers](http://go.wwu.de/xhtf9)
+
+* Making your projects reproducible
+
+    * Jakub's example [OSF repo](https://osf.io/3d97m/) and the [GitHub repo](https://github.com/kubakrukar/sketchmaptypes/tree/main)
+
+    * for R, remember to add 'runtime.txt' and 'install.R' before submitting the repo link to [MyBinder](https://mybinder.org)
+
+    * in order to open the RStudio window in Binder automatically, add this at the end of the binder link: `?urlpath=rstudio`
+
+* Feedback session: [spreadsheet with links to each other's projects](go.wwu.de/lp4jt)
 
 * Slides from Jakub's block course will appear here
 
