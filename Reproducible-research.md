@@ -20,7 +20,7 @@
 
 * [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u) [png]
 
-* [Slides from reproducing the AGILE papers](http://go.wwu.de/xhtf9)
+* [Slides from your attempts at reproducing AGILE papers](http://go.wwu.de/xhtf9)
 
 * Making your projects reproducible
 
@@ -32,9 +32,9 @@
 
     * if you're uploading .Rmd files to GitHub you can use `output: github_document` in order to knit into .md files that are rendered by GithHub in the browser (i.e., the reader can see the output without downloading/cloning the repo)
 
-    * there seems to be a bug in MyBinder and `install.R` is not always called automatically. Call it at the beginning of your script.
+    * there seems to be a bug in MyBinder and `install.R` is not always called automatically. Call `install.R` at the beginning of your script.
 
-* Feedback session: [spreadsheet with links to each other's projects](go.wwu.de/lp4jt)
+* Feedback session: [spreadsheet with links to each other's reproducible OSF/GitHub projects](go.wwu.de/lp4jt)
 
 * [Jakub's slides]
 
