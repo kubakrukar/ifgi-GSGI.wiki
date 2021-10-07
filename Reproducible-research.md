@@ -16,9 +16,9 @@
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
 
-    * ...and [collaborative notes from that talk](http://go.wwu.de/nh5zv) [pdf](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/Reproducible_research_course/2021.10.06_Markowetz_collab_notes.pdf)
+    * ...and [collaborative notes from that talk](http://go.wwu.de/nh5zv) and [pdf](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/Reproducible_research_course/2021.10.06_Markowetz_collab_notes.pdf)
 
-* [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u) [png](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/Reproducible_research_course/2021.10.06_TuringWay_MiroBoard.png)
+* [Miro board with notes from The Turing Way](http://go.wwu.de/4mb5u) and [png](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/Reproducible_research_course/2021.10.06_TuringWay_MiroBoard.png)
 
 * [Slides from your attempts at reproducing AGILE papers](http://go.wwu.de/xhtf9)
 
