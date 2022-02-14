@@ -1,5 +1,7 @@
 The course structure for the GSGI can be found from p. 7 on the following [link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
 
+The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html)
+
 ### Orientation camp 
 When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. 
 
