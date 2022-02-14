@@ -1,6 +1,18 @@
-The course structure for the GSGI can be found from p. 7 on the following [link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
+## Graduate program structure
 
-The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html)
+The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) and includes:
+
+The education and training programme is structured into the following five phases, each of them containing a small set of specific milestones:
+
+1. **Introduction**, including preliminary course programme, and proposal for dissertation, publications, and exchange.
+2. **Exploration**, including defense of revised proposal, and at least _one publication submitted to an international conference._
+3. **Implementation**, including at least _one publication submitted to an international, peer-reviewed journal._
+4. **Finalisation**, including synopsis and final version of dissertation.
+5. M**obility**, typically involving a _three to six-month exchange with an external partner_, to be conducted following Phase 1 and prior to Phase 5.
+
+## Graduate School Geoinformatics requirements
+
+The course structure for the GSGI can be found from p. 7 on the following [link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
 
 ### Orientation camp 
 When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. 
