@@ -1,6 +1,6 @@
 ## Short review (based on the official document from the GSGI Graduate School):
 
-The steps here are a rapid overview of your PhD graduation requirements. Please confirm with the Graduate School and read the official document link to the Official document](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) 
+The steps here are a rapid overview of your PhD graduation requirements. Please confirm with the Graduate School and read the official document [link to the Official document](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) 
 
 ### First year:
 1. Check the regulations and find out if you are a Scholarship holder (3 years) or a Researcher/Contract (4.5 years)
