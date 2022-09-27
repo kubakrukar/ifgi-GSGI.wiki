@@ -19,7 +19,7 @@
 
 For contract PhD Students, as they have teaching hours, their times get delayed, but generally, these are the minimum requirements.
 
-[## Graduate program structure](https://github.com/kubakrukar/ifgi-GSGI/wiki/GSGI-program-structure-and-requirements)
+## [Graduate program structure](https://github.com/kubakrukar/ifgi-GSGI/wiki/GSGI-program-structure-and-requirements)
 
 The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) and includes:
 
