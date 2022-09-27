@@ -1,0 +1,22 @@
+## Short review (based on the official document from the GSGI Graduate School):
+
+### First year:
+1. Check the regulations and find out if you are a Scholarship holder (3 years) or a Researcher/Contract (4.5 years)
+2. Read the official document with all the details: [link to the PDF](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) 
+3. Review the Excel file with the credit table for the courses you need to take [link to the excel](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/University%20procedures/Template_Requirements_Transcript.xlsx)
+4. Submit your Proposal once you complete the 1st year (confirm with the Professors the official date) 5 DAYS BEFORE THE DEFENSE.
+
+### Second year:
+1. Publish at a big/international conference
+2. Start working on your journal publication
+3. Journal publication
+4. Start preparing for your external semester (six months for scholarship holders, three months for contract PhDs)
+
+### Third year:
+1. Further publications
+2. Synopsis of doctoral thesis
+3. Check your GSGI credits requirements
+
+For contract PhD Students, as they have teaching hours, their times get delayed, but generally, these are the minimum requirements.
+
+[CHECK THE COMPLETE GUIDE ON](https://github.com/kubakrukar/ifgi-GSGI/wiki/GSGI-program-structure-and-requirements)
