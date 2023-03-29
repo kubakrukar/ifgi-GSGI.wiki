@@ -4,4 +4,4 @@
 
 # Take control of your personal brand
 
-* [Slides by Violeta](https://github.com/kubakrukar/ifgi-GSGI/blob/main/Brand-Violeta.pdf)
+* [Slides by Violeta](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/GSGI%20Meetings/2021/Brand-Violeta.pdf)
