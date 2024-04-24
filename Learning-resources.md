@@ -10,6 +10,7 @@ You can link your university account to the following resources:
 
 * [LinkedIn learning](https://www.linkedin.com/learning): unlimited courses
 * [GitHub Campus](https://education.github.com/pack/offers): access to software, cloud services, repository services and more for a period of time for free.
+* [Notion - Note taking](https://www.notion.so/help/notion-for-education): Free Plus membership!
 * [DBIS](https://dbis.ur.de/detail.php?bib_id=ulbms&titel_id=8042): Journal Catalogue
 * [IEEE Explore](https://ieeexplore.ieee.org/Xplore/home.jsp): Access to papers
 
