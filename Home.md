@@ -1,20 +1,26 @@
 ## Topics covered during the meetings:
 
-* [[Presentation tips]]
+* [[Getting feedback]]
 
-* [[Writing tips]]
+* [[Learning Resources]]
 
 * [[Managing your personal brand]]
 
 * [[Find a summer school]]
 
+* [[Managing your personal brand]]
+
+* [[Presentation tips]]
+
 * [[Productivity techniques]]
 
-* [[Getting feedback]]
+* [[Writing tips]]
+
+* [[Reproducible research]]
 
 * [[Taking notes]]
 
-* [[Reproducible research]]
+* [[Writing tips]]
 
 ## Other
 
