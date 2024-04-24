@@ -10,5 +10,6 @@ Has anyone tried any of them and can recommend the content?
 
 * [Simulation models](https://exmodelo.org)
 * [Bayesian statistics](https://jasp-stats.org/jags-workshop/)
+* [Duke Machine Learning Winter School: Computer Vision](https://iss.duke.edu/events/duke-machine-learning-winter-school-computer-vision)
 
 
