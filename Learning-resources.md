@@ -4,6 +4,7 @@
 * [Software IT courses](https://www.uni-muenster.de/IT/services/lehre/schulungen/index.html): mostly in German, but also some self-study in English
 * [German language skills](https://www.uni-muenster.de/Sprachenzentrum/en/gastwi/index.html): German language courses for visiting  scholars / international researchers
 * [GPT Uni-Münster](https://gpt.uni-muenster.de/): Diverse large language models at your disposal
+* [Writing training from Uni Muenster](https://www.uni-muenster.de/Schreiblesezentrum/veranstaltungen/aktuelles_seminarangebot.html): only in German?
 
 <h2>External resources with uni email</h2>
 You can link your university account to the following resources:
