@@ -2,7 +2,38 @@ GSGI Meetings take place once a month (usually on Wednesday at 14:00), except th
 
 
 
+—— GSGI  MEETING  FORMAT ——
 
+…::: 1. Lightning talks :::…
+
+At the beginning of the meeting each person takes a minute or two to share a highlight from their last month. Instead of broadly talking about your tasks last month, please discuss 1-2 of the following topics. This can be a single sentence, or a longer response. 
+
+The topics are [pick min. 1, max. 2 from the previous month]:
+* A new technique I have learnt last month
+* A useful recent experience worth sharing
+* Something that feels like a success [explain why]
+* An epic fail
+* Something I was counting on but it hasn’t happened
+* A mistake I will never make again
+* A problem I am struggling to solve [explain]
+
+You can take up to ~5 minutes for this, if you want.
+
+
+
+…::: 2. Discussion :::…
+
+One person picks a topic for discussion each month and prepares for moderating the discussion. If you're leading the discussion please prepare a few "guiding questions”: things that you want to get out of the other attendees. Think of this as crowdsourcing: personal experiences, personal preferences, and useful tips.
+
+Example: if the topic is “How to do great presentations”, the guiding questions can be:
+- “what is the best/worst talk you have ever seen”
+- “what annoys you the most when listening to presentations”
+- “have you ever consciously improved something in your own presentation style”
+
+
+
+
+------
 
 
 Below is the record of most useful tips / resources that were covered during the Monthly Meetings. Feel free to extend it!
