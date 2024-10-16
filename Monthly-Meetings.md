@@ -2,9 +2,9 @@ GSGI Meetings take place once a month (usually on Wednesday at 14:00), except th
 
 
 
-—— GSGI  MEETING  FORMAT ——
+# GSGI Meeting Format
 
-…::: 1. Lightning talks :::…
+**1. Lightning talks**
 
 At the beginning of the meeting each person takes a minute or two to share a highlight from their last month. Instead of broadly talking about your tasks last month, please discuss 1-2 of the following topics. This can be a single sentence, or a longer response. 
 
@@ -21,7 +21,7 @@ You can take up to ~5 minutes for this, if you want.
 
 
 
-…::: 2. Discussion :::…
+**2. Discussion**
 
 One person picks a topic for discussion each month and prepares for moderating the discussion. If you're leading the discussion please prepare a few "guiding questions”: things that you want to get out of the other attendees. Think of this as crowdsourcing: personal experiences, personal preferences, and useful tips.
 
