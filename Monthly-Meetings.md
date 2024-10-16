@@ -1,4 +1,4 @@
-GSGI Meetings take place once a month (usually on Wednesday at 14:00), except the Summer holiday. All PhD students are welcome to join, regardless of whether they are GSGI members or not. A semi-complete record of previously discussed topics is [here](https://docs.google.com/spreadsheets/d/1ihTkGJHaS9jboBEJERABKcZzEx430yFZIsWBLDiu-EM/edit?gid=0#gid=0).
+GSGI Meetings take place once a month (usually on Wednesday at 14:00), except the Summer holiday. All PhD students are welcome to join, regardless of whether they are GSGI members or not. A semi-complete record of previously discussed topics is [here](https://docs.google.com/spreadsheets/d/1ihTkGJHaS9jboBEJERABKcZzEx430yFZIsWBLDiu-EM/edit?gid=0#gid=0). The date of each meeting is communicated via GSGI e-mail Mailing List (ask Jakub to add you).
 
 
 
