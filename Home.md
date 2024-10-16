@@ -1,6 +1,6 @@
 ## Topics covered during the meetings:
 
-* [[Getting feedback]]
+* [[Topics/Getting feedback]]
 
 * [[Learning Resources]]
 
