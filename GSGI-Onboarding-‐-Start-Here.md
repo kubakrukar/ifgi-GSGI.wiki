@@ -40,3 +40,7 @@ For contract PhD Students, as they have teaching hours, their times get delayed,
 * [Notion - Note taking](https://www.notion.so/help/notion-for-education): Free Plus membership!
 * [DBIS](https://dbis.ur.de/detail.php?bib_id=ulbms&titel_id=8042): Journal Catalogue
 * [IEEE Explore](https://ieeexplore.ieee.org/Xplore/home.jsp): Access to papers
+
+
+------
+*(Please ask Jakub before making changes to this page.)*
