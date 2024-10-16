@@ -47,3 +47,7 @@ Sometimes the courses are in LSF, but they don't need to be there. It is enough 
 If you find any other (online) course offered by somebody else which you would like, suggest to your supervisor to use this as a course in some module. The course program is intended as an incentive to take an interesting course, not as an additional burden!
 
 (Disclaimer: this document is based on email sent to the GSGI list on 2021 and the official GSGI graduate school pdf)
+
+
+------
+**(Please ask Jakub before making changes to this page.)**
