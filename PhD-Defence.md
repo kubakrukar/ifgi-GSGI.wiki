@@ -1,0 +1,1 @@
+* A [list of questions](https://pad.uni-muenster.de/PZqQ2rgYSgutm7bWO6dSxA#) asked to PhD students during their defence (courtesy of Daniel Nüst) 
