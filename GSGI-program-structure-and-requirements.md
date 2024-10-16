@@ -50,4 +50,4 @@ If you find any other (online) course offered by somebody else which you would l
 
 
 ------
-**(Please ask Jakub before making changes to this page.)**
+*(Please ask Jakub before making changes to this page.)*
