@@ -1,4 +1,4 @@
-[[GSGI Onboarding - Start Here]]
+[[GSGI Onboarding ‐ Start Here]]
 
 [[Monthly Meetings]]
 
