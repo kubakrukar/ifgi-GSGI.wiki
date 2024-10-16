@@ -35,17 +35,18 @@ Example: if the topic is “How to do great presentations”, the guiding questi
 
 ------
 
+# Previous meetings
 
 Below is the record of most useful tips / resources that were covered during the Monthly Meetings. Feel free to extend it!
 
-# Getting Feedback
+## Getting Feedback
 
 * [Rubber duck debugging](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
 > You try to explain your problem to a rubber duck with very simple words. Quite often, you are then actually able to solve that problem since you have broken it down using easy language. In the past, I have actually been the rubber duck for numerous colleagues who had much more knowledge in their area than I had. Quite often, explaining their problem to me and then having a basic discussion (you know, I am just rubber duck), they were able to solve their problem. So in case you are stuck and ever feel like you need to explain your problem to somebody who is not from your area, just drop me a line. :duck: 
 
 
 
-# Take control of your personal brand
+## Take control of your personal brand
 
 * [Slides by Violeta](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/GSGI%20Meetings/2021/Brand-Violeta.pdf)
 
@@ -53,9 +54,9 @@ Below is the record of most useful tips / resources that were covered during the
 
 
 
-# Find a summer school
+## Find a summer school
 
-## Search engines for summer schools:
+**Search engines for summer schools:**
 
 Has anyone tried any of them and can recommend the content?
 
@@ -63,19 +64,19 @@ Has anyone tried any of them and can recommend the content?
 
 * https://www.resurchify.com/
 
-## Summer schools taken and recommended by some GSGI researchers:
+**Summer schools taken and recommended by some GSGI researchers:**
 
 * [Simulation models](https://exmodelo.org)
 * [Bayesian statistics](https://jasp-stats.org/jags-workshop/)
 * [Duke Machine Learning Winter School: Computer Vision](https://iss.duke.edu/events/duke-machine-learning-winter-school-computer-vision)
 
 
-# Presentation tips
+## Presentation tips
 
 * [How to Give a Great Research Talk](https://youtu.be/sT_-owjKIbA) by Simon Peyton Jones.
 
 
-# Productivity techniques
+## Productivity techniques
 
 * [Quiz: Which productivity method is right for you?](https://todoist.com/productivity-methods)
 
@@ -89,7 +90,7 @@ Has anyone tried any of them and can recommend the content?
 * [How to apply AGILE methods to Academia](https://github.com/kubakrukar/ifgi-GSGI/blob/main/GSGI_meeting_minutes_12_05_21.pdf): minutes from our past meeting contain a link to few articles and their summary.
 
 
-# Writing tips
+## Writing tips
 
 * [How to write a great research paper](https://youtu.be/VK51E3gHENc) by Simon Peyton Jones.
 
@@ -98,9 +99,9 @@ Has anyone tried any of them and can recommend the content?
 * [Uni Muenster has a centre offering writing support and training](https://www.uni-muenster.de/Schreiblesezentrum/veranstaltungen/aktuelles_seminarangebot.html) - has anyone tried it? Is there any offer in English?
 
 
-# Reproducible research
+## Reproducible research
 
-## Useful overview material
+**Useful overview material:**
 
 * [Reproducibility knowledge base at WWU](https://confluence.uni-muenster.de/display/r2s2/Reproducible+research%3A+general+material) has tones of **curated** resources.
 
@@ -116,7 +117,7 @@ Has anyone tried any of them and can recommend the content?
 
 
 
-## Reproducible research GSGI block course in 2021 
+**Resources from the reproducible research GSGI block course in 2021:**
 
 * [Five selfish reasons talk by Markowetz](https://youtu.be/S8bU1CyEkRM?t=186)
 
@@ -146,7 +147,7 @@ Has anyone tried any of them and can recommend the content?
 
 
 
-# Taking notes
+## Taking notes
 
 * Take smart (interconnected) notes aka create a "personal wikipedia" with [Logseq](http://logseq.com).
 
