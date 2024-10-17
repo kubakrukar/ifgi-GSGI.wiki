@@ -27,6 +27,7 @@ For contract PhD Students, as they have teaching hours, their times get delayed,
 
 # General University resources
 
+* [CERes - Center for Emerging Researchers](https://www.uni-muenster.de/CERes/en/index.html) provides support and regular training sessions for PhD students of the Münster University
 * [QPOS](https://studium.uni-muenster.de/qisserver): you can filter all university courses by language from all faculties
 * [Software IT courses](https://www.uni-muenster.de/IT/services/lehre/schulungen/index.html): mostly in German, but also some self-study in English
 * [German language skills](https://www.uni-muenster.de/Sprachenzentrum/en/gastwi/index.html): German language courses for visiting  scholars / international researchers
