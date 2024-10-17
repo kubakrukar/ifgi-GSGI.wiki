@@ -2,7 +2,7 @@
 
 [[2 ‐ GSGI program structure and requirements]]
 
-[[3 - Monthly Meetings]]
+[[3 ‐ Monthly Meetings]]
 
 [[4 - Proposal Defence (after Year 1)]]
 
