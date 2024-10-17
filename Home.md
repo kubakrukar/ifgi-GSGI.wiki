@@ -6,4 +6,4 @@
 
 [[4 ‐ Proposal Defence (after Year 1)]]
 
-[[5 - PhD Defence]]
+[[5 ‐ PhD Defence]]
