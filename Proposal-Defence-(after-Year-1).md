@@ -1,0 +1,1 @@
+* some of the previous (successfully defended) GSGI project proposals are [here](https://github.com/kubakrukar/ifgi-GSGI/tree/main/docs/Proposals)
