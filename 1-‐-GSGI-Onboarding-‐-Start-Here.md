@@ -2,16 +2,16 @@ Welcome to GSGI: A structured PhD programme of the Institute for Geoinformatics 
 
 Here is a list of things to take care of when you join:
 
-1. Contact Jakub Krukar in order to be added to:
+### 1. Contact Jakub Krukar in order to be added to:
   * GSGI Mailing list (this is how your will learn about [[Monthly Meetings]] )
   * GSGI [Mattermost](https://mattermost.uni-muenster.de) channel (for informal communication with other PhD students at the institute)
   * Inform Jakub about your PhD Starting Date - date of the defence will be calculated based on this
 
-2. Enrol for your Doctoral Degree. In both of the points below, when asked for your Study Programme ("Promotionsfach"), write: *"Geoinformatik (Vertiefung: Graduate School of Geoinformatics)"*.
+### 2. Enrol for your Doctoral Degree. In both of the points below, when asked for your Study Programme ("Promotionsfach"), write: *"Geoinformatik (Vertiefung: Graduate School of Geoinformatics)"*.
   * Doctoral candidates must be continuously enrolled from the start until the last doctoral exam (defence). Enrol at the earliest possible time after starting the doctoral procedure. [Link to the online enrolment portal is here](https://www.uni-muenster.de/forschung/en/promotion/einschreibung.html)
   * Supervision agreement must be signed between the supervisor and the doctoral candidate. Arrange this with your supervisor after being physically at the Institute and deliver the signed document to Franziska Holterhaus at room 03 in the GEO1 building [link to the "Betreuungsvereinbarung" document at the bottom of this page](https://www.uni-muenster.de/Geowissenschaften/forschung/promotionen/PromotionsverfahrenEinschreibung.html)
 
-3. Familiarise yourself with the University resources available to you as the PhD student
+### 3. Familiarise yourself with the University resources available to you as the PhD student
 
 * [CERes - Center for Emerging Researchers](https://www.uni-muenster.de/CERes/en/index.html) provides support and regular training sessions for PhD students of the Münster University
 * [QPOS](https://studium.uni-muenster.de/qisserver): you can filter all university courses by language from all faculties
@@ -21,7 +21,7 @@ Here is a list of things to take care of when you join:
 * [Writing training from Uni Muenster](https://www.uni-muenster.de/Schreiblesezentrum/veranstaltungen/aktuelles_seminarangebot.html): only in German?
 * [University Library](https://www.ulb.uni-muenster.de/en/index.html) can order books for you even if they are not available in their catalogue
 
-### External resources available with uni email (You can link your university account to get access to the following resources):
+#### External resources available with uni email (You can link your university account to get access to the following resources):
 
 * [LinkedIn learning](https://www.linkedin.com/learning): unlimited courses
 * [GitHub Campus](https://education.github.com/pack/offers): access to software, cloud services, repository services and more for a period of time for free.
