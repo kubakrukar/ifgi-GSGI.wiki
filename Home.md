@@ -4,6 +4,6 @@
 
 [[3 ‐ Monthly Meetings]]
 
-[[4 - Proposal Defence (after Year 1)]]
+[[4 ‐ Proposal Defence (after Year 1)]]
 
 [[5 - PhD Defence]]
