@@ -1,4 +1,4 @@
-[[1 - GSGI Onboarding ‐ Start Here]]
+[[1 ‐ GSGI Onboarding ‐ Start Here]]
 
 [[2 - GSGI program structure and requirements]]
 
