@@ -4,7 +4,7 @@ Here is a list of things to take care of when you join:
 
 1. Contact Jakub Krukar in order to be added to:
   * GSGI Mailing list (this is how your will learn about [[Monthly Meetings]] )
-  * GSGI Mattermost channel (for informal communication with other PhD students at the institute)
+  * GSGI [Mattermost](https://mattermost.uni-muenster.de) channel (for informal communication with other PhD students at the institute)
 
 2. Enrol for your Doctoral Degree. In both of the points below, when asked for your Study Programme ("Promotionsfach"), write: *"Geoinformatik (Vertiefung: Graduate School of Geoinformatics)"*.
   * Doctoral candidates must be continuously enrolled from the start until the last doctoral exam (defence). Enrol at the earliest possible time after starting the doctoral procedure. [Link to the online enrolment portal is here](https://www.uni-muenster.de/forschung/en/promotion/einschreibung.html)
