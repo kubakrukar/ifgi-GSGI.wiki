@@ -1,9 +1,9 @@
-[[GSGI Onboarding ‐ Start Here]]
+[[1 - GSGI Onboarding ‐ Start Here]]
 
-[[GSGI program structure and requirements]]
+[[2 - GSGI program structure and requirements]]
 
-[[Monthly Meetings]]
+[[3 - Monthly Meetings]]
 
-[[Proposal Defence (after Year 1)]]
+[[4 - Proposal Defence (after Year 1)]]
 
-[[PhD Defence]]
+[[5 - PhD Defence]]
