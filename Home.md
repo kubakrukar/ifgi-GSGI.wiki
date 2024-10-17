@@ -1,6 +1,6 @@
 [[1 ‐ GSGI Onboarding ‐ Start Here]]
 
-[[2 - GSGI program structure and requirements]]
+[[2 ‐ GSGI program structure and requirements]]
 
 [[3 - Monthly Meetings]]
 
