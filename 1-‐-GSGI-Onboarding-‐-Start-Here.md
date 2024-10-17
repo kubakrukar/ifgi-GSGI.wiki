@@ -20,6 +20,7 @@ Here is a list of things to take care of when you join:
 * [GPT Uni-Münster](https://gpt.uni-muenster.de/): Diverse large language models at your disposal
 * [Writing training from Uni Muenster](https://www.uni-muenster.de/Schreiblesezentrum/veranstaltungen/aktuelles_seminarangebot.html): only in German?
 * [University Library](https://www.ulb.uni-muenster.de/en/index.html) can order books for you even if they are not available in their catalogue
+* As a member of the Institute you can rent a boathouse ("Wersehaus") near Münster, for private or work-related activities. The house has a kicker table, basic kitchen, toilets, a workshop room (chairs, tables), wifi, and boats (canoe, SUP). The offer is **free of charge**. Ask Thomas Bartoschek about details. [link to the booking system](https://ifgi.uni-muenster.de/wersehaus/)
 
 #### External resources available with uni email (You can link your university account to get access to the following resources):
 
