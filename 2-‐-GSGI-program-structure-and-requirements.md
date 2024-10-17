@@ -1,26 +1,16 @@
-## [Graduate program structure](https://github.com/kubakrukar/ifgi-GSGI/wiki/GSGI-program-structure-and-requirements)
+Graduate School of Geoinformatics is a structured PhD programme. In order to complete it along your PhD, you need to fulfil a set of requirements listed below.
 
+Requirements are confirmed by collecting a signature from your supervisor under a document listing the specific courses you have taken. This document is available here: [credit table for the courses you need to take](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/University%20procedures/Template_Requirements_Transcript.xlsx)
 
-Review the Excel file with the credit table for the courses you need to take [link to the excel](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/University%20procedures/Template_Requirements_Transcript.xlsx)
+The extended course structure for the GSGI can be found from p. 7 in the following document (German only): [link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
 
-The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) and includes:
-The education and training programme is structured into the following five phases, each of them containing a small set of specific milestones:
+The list below is a shortened and translated version.
 
-1. **Introduction**, including preliminary course programme and proposal for dissertation, publications, and exchange.
-2. **Exploration**, including defence of revised proposal and at least _one publication submitted to an international conference._
-3. **Implementation**, including at least _one publication submitted to an international, peer-reviewed journal._
-4. **Finalisation**, including synopsis and final version of the dissertation.
-5. **Mobility**, typically involving a _three to six-month exchange with an external partner_, to be conducted following Phase 1 and before Phase 5.
+# 1. Orientation camp (1 CP)
+When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. This can be a substituted with other form of orientation, in which you presented your project idea.
 
-## Graduate School Geoinformatics requirements
+# 2. First-year Proposal Presentation
 
-The course structure for the GSGI can be found from p. 7 on the following [link](https://www.uni-muenster.de/imperia/md/content/wwu/ab_uni/ab2012/ausgabe26/beitrag_03.pdf)
-
-### Orientation camp 
-When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. 
-
-### First-year Proposal Presentation
-At the end of the first year, you are asked to do a presentation about your Research Proposal. The presentation is around 15 minutes + 10 min discussion and a further committee meeting. Your proposal should be 2-5 pages + 1-page time schedule and should be sent five days before the presentation to all professors. Preferably also shared with the GSGI group. **Proposal Content: Intro, Related Work, Research Questions and Objectives, Methods + Workpackages, Expected Results / Evaluation**
 
 ### Forschungskolloquium 
 This is the [GI-Forum](https://www.uni-muenster.de/Geoinformatics/en/GI-Forum/index.php)
@@ -50,6 +40,14 @@ If you find any other (online) course offered by somebody else which you would l
 
 (Disclaimer: this document is based on email sent to the GSGI list on 2021 and the official GSGI graduate school pdf)
 
+
+
+
+1. **Introduction**, including preliminary course programme and proposal for dissertation, publications, and exchange.
+2. **Exploration**, including defence of revised proposal and at least _one publication submitted to an international conference._
+3. **Implementation**, including at least _one publication submitted to an international, peer-reviewed journal._
+4. **Finalisation**, including synopsis and final version of the dissertation.
+5. **Mobility**, typically involving a _three to six-month exchange with an external partner_, to be conducted following Phase 1 and before Phase 5.
 
 ------
 *(Please ask Jakub before making changes to this page.)*
