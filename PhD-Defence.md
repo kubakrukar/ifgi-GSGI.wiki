@@ -1,1 +1,3 @@
 * A [list of questions](https://pad.uni-muenster.de/PZqQ2rgYSgutm7bWO6dSxA#) asked to PhD students during their defence (courtesy of Daniel Nüst) 
+
+* For PhD students joining the Faculty after 2023 there are no grades for their PhD, only passed/not passed, with the exception of *summa cum laude* distinction. For summa cum laude you must get a 3rd review (all 3 must agree to summa cum laude) AND get summa in the oral defence.
