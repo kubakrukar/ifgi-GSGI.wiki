@@ -7,47 +7,40 @@ The extended course structure for the GSGI can be found from p. 7 in the followi
 The list below is a shortened and translated version.
 
 # 1. Orientation camp (1 CP)
-When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. This can be a substituted with other form of orientation, in which you presented your project idea.
+When you start graduate school, we usually have an event in which there is a presentation about the graduate school, and newcomers give their presentations to join the graduate school. This can be substituted with other form of orientation, in which you presented your project idea.
 
-# 2. First-year Proposal Presentation
+# 2. Research colloquia
+Most GSGI members complete this by attending the [GI-Forum](https://www.uni-muenster.de/Geoinformatics/en/GI-Forum/index.php). Other research colloquia thematically linked to your work can be used as equivalent.
 
+# 3. Joint (virtual) research seminar.
+Your monthly GSGI meetings count as this. In some older projects these were virtual, hence the name.
 
-### Forschungskolloquium 
-This is the [GI-Forum](https://www.uni-muenster.de/Geoinformatics/en/GI-Forum/index.php)
-
-### Virtual research seminar
-Your monthly GSGI meetings count as virtual seminars.
-
-### Interdisciplinary courses and advanced GI topics
+# 4. Interdisciplinary courses 
 All classes you take or give in our master's degree (or computer science) count in this module.
 
-### General studies
-These can be language courses, writing courses, and courses on ethics from the Graduate Center.
+# 5. Advanced GI topics
+All classes you take or give in our master's degree (or computer science) count in this module.
 
-### Summer School
-You can participate in summer school or anything you are interested in. Due to corona, this is probably not possible or not feasible because the digital offers are not attractive. If you don't find any attractive offers, we will discuss a workaround.
+# 6. General studies
+These can be language courses, writing courses, and courses on ethics from [CERes](https://www.uni-muenster.de/CERes/).
 
-### Workshop/Symposium
-It would help if you organised a workshop, symposium, summer school, or something similar. This can also be a virtual workshop. Ideally, this is in your area of expertise and happens towards the end of your PhD. It should not be useless extra work, but help improve your visibility in your research community.
+# 7. Summer School
+You can participate in a summer school or a related activity. If you don't find any attractive offers during your PhD, discuss a workaround with your supervisor.
 
-### Career Development
-Courses by the [Graduate Center](https://www.uni-muenster.de/GraduateCentre/en/events/Events.html)
+# 8. Symposium/workshop
+Organising a workshop, symposium, summer school, including a virtual workshop counts towards this module. Ideally, this is in your area of expertise and happens towards the end of your PhD. It should not be useless extra work, but help improve your visibility in your research community.
 
-### Aditional remarks
-Sometimes the courses are in LSF, but they don't need to be there. It is enough to list that you took the class when you took it and which module it should go to. Ultimately, we sign the list and hand it over to the examination office.
+# 9. Career Development
+Courses by the [CERes](https://www.uni-muenster.de/CERes/) and similar.
 
-If you find any other (online) course offered by somebody else which you would like, suggest to your supervisor to use this as a course in some module. The course program is intended as an incentive to take an interesting course, not as an additional burden!
+## Aditional remarks
+Sometimes courses are listed in [LSF](https://studium.uni-muenster.de/qisserver/rds?state=user&type=0), but they don't need to be there. Therefore, it is enough to list that you took the class in the excel spreadsheet, together with the date, under the module it should count towards. Ultimately, the supervisor must sign the list and it is handed over to the examination office.
 
-(Disclaimer: this document is based on email sent to the GSGI list on 2021 and the official GSGI graduate school pdf)
+If you find any other (online) course offered by somebody else which you would like, suggest to your supervisor to use this as a course in a respective module. The course program is intended as an incentive to take an interesting course, not as an additional burden!
 
 
-
-
-1. **Introduction**, including preliminary course programme and proposal for dissertation, publications, and exchange.
-2. **Exploration**, including defence of revised proposal and at least _one publication submitted to an international conference._
-3. **Implementation**, including at least _one publication submitted to an international, peer-reviewed journal._
-4. **Finalisation**, including synopsis and final version of the dissertation.
-5. **Mobility**, typically involving a _three to six-month exchange with an external partner_, to be conducted following Phase 1 and before Phase 5.
+## Mobility
+Unless there are any special circumstances, you are expected to organise a _three to six-month exchange with an external partner_, to be conducted after Year 1.
 
 ------
 *(Please ask Jakub before making changes to this page.)*
