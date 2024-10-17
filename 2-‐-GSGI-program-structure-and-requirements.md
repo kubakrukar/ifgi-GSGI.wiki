@@ -1,7 +1,9 @@
 ## [Graduate program structure](https://github.com/kubakrukar/ifgi-GSGI/wiki/GSGI-program-structure-and-requirements)
 
-The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) and includes:
 
+Review the Excel file with the credit table for the courses you need to take [link to the excel](https://github.com/kubakrukar/ifgi-GSGI/blob/main/docs/University%20procedures/Template_Requirements_Transcript.xlsx)
+
+The program phases/structure can be found in [link](https://www.uni-muenster.de/Geoinformatics/en/Studies/study_programs/PhD/structure.html) and includes:
 The education and training programme is structured into the following five phases, each of them containing a small set of specific milestones:
 
 1. **Introduction**, including preliminary course programme and proposal for dissertation, publications, and exchange.
