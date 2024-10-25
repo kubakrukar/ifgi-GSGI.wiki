@@ -10,6 +10,7 @@ Here is a list of things to take care of when you join:
 ### 2. Enrol for your Doctoral Degree. In both of the points below, when asked for your Study Programme ("Promotionsfach"), write: *"Geoinformatik (Vertiefung: Graduate School of Geoinformatics)"*.
   * Doctoral candidates must be continuously enrolled from the start until the last doctoral exam (defence). Enrol at the earliest possible time after starting the doctoral procedure. [Link to the online enrolment portal is here](https://www.uni-muenster.de/forschung/en/promotion/einschreibung.html)
   * Supervision agreement must be signed between the supervisor and the doctoral candidate. Arrange this with your supervisor after being physically at the Institute and deliver the signed document to Franziska Holterhaus at room 03 in the GEO1 building [link to the "Betreuungsvereinbarung" document at the bottom of this page](https://www.uni-muenster.de/Geowissenschaften/forschung/promotionen/PromotionsverfahrenEinschreibung.html)
+* If you notice you're enrolled to the PhD in Geoinformatics but not to the Graduate School (and should be), you have to fill out the form "Betreuungsvereinbarung" and declare that you are participating in the Graduate School. Afterward, on the University homepage, you must re-enroll ("Umschreibung") for the PhD in Geoinformatics [here](https://studienbewerbung.uni-muenster.de/immatrikulation/).
 
 ### 3. Familiarise yourself with the University resources available to you as the PhD student
 
