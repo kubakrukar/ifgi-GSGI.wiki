@@ -11,6 +11,12 @@ Here is a list of things to take care of when you join:
   * Doctoral candidates must be continuously enrolled from the start until the last doctoral exam (defence). Enrol at the earliest possible time after starting the doctoral procedure. [Link to the online enrolment portal is here](https://www.uni-muenster.de/forschung/en/promotion/einschreibung.html)
   * Supervision agreement must be signed between the supervisor and the doctoral candidate. Arrange this with your supervisor after being physically at the Institute and deliver the signed document to Franziska Holterhaus at room 03 in the GEO1 building [link to the "Betreuungsvereinbarung" document at the bottom of this page](https://www.uni-muenster.de/Geowissenschaften/forschung/promotionen/PromotionsverfahrenEinschreibung.html)
 * If you notice you're enrolled to the PhD in Geoinformatics but not to the Graduate School (and should be), you have to fill out the form "Betreuungsvereinbarung" and declare that you are participating in the Graduate School. Afterward, on the University homepage, you must re-enroll ("Umschreibung") for the PhD in Geoinformatics [here](https://studienbewerbung.uni-muenster.de/immatrikulation/).
+* Alternative experience to the above:
+> how the official enrollment for the GSGI works. Apparently it is quite easy, you just have to show proof that you are part of the GSGI. Sending that by email to [studierendenverwaltung@uni-muenster.de](mailto:studierendenverwaltung@uni-muenster.de) is enough. A valid proof of participation of the GSGI would be a Betreuungszusage (the one page document signed by your supervisor required for enrollment) with the following features: 
+- The study subject is "Geoinformatik (Vertiefung: Graduate School of Geoinformatics)"
+- A stamp from the GSGI
+- Do not mark any field in the cooperation section. (Selecting "No cooperation" was the reason why it was not working for me.)
+If you have your Betreuungsvereinbarung (the 3 page document signed by your supervisor and yourself) with the same information that should work as well. There is no re-enrollment needed if you are already enrolled for the PhD in Geoinformatics. A short email with proof of participating in the GSGI is all the Studierendensekretariat needs to set the Vertiefung/Specialisation correctly.
 
 ### 3. Familiarise yourself with the University resources available to you as the PhD student
 
