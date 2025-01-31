@@ -3,7 +3,8 @@ Welcome to GSGI: A structured PhD programme of the Institute for Geoinformatics 
 Here is a list of things to take care of when you join:
 
 ### 1. Contact Jakub Krukar in order to be added to:
-  * GSGI Mailing list (this is how your will learn about [[Monthly Meetings]] )
+  * GSGI Mailing list (this is how your will learn about [[3 ‐ Monthly Meetings
+]] )
   * GSGI [Mattermost](https://mattermost.uni-muenster.de) channel (for informal communication with other PhD students at the institute)
   * Inform Jakub about your PhD Starting Date - date of the defence will be calculated based on this
 
