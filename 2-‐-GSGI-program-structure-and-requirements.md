@@ -40,7 +40,7 @@ If you find any other (online) course offered by somebody else which you would l
 
 
 ## Mobility
-Unless there are any special circumstances, you are expected to organise a _three to six-month exchange with an external partner_, to be conducted after Year 1.
+Unless there are any special circumstances, you are expected to organise a _three to six-month exchange with an external partner_, to be conducted after Year 1. Funding might be organised externally, e.g., through Erasmus (as a practicum stay 1-12 months).
 
 ------
 *(Please ask Jakub before making changes to this page.)*
